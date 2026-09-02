@@ -1,0 +1,3198 @@
+fileFormatVersion: 2
+guid: 6a43c9c672ce215499cc703318247df4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1093187922575669364
+    second: pngtree-cherry-slice-png-image_21083006_0
+  - first:
+      213: -2237877742296103061
+    second: pngtree-cherry-slice-png-image_21083006_1
+  - first:
+      213: 8218403092655240960
+    second: pngtree-cherry-slice-png-image_21083006_2
+  - first:
+      213: -3002286946988388191
+    second: pngtree-cherry-slice-png-image_21083006_3
+  - first:
+      213: -1861111219326947690
+    second: pngtree-cherry-slice-png-image_21083006_4
+  - first:
+      213: -4801258020761279757
+    second: pngtree-cherry-slice-png-image_21083006_5
+  - first:
+      213: 1299170960976080683
+    second: pngtree-cherry-slice-png-image_21083006_6
+  - first:
+      213: -2935990305231352119
+    second: pngtree-cherry-slice-png-image_21083006_7
+  - first:
+      213: 6913615392314403569
+    second: pngtree-cherry-slice-png-image_21083006_8
+  - first:
+      213: -7377160497215251732
+    second: pngtree-cherry-slice-png-image_21083006_9
+  - first:
+      213: -4028238213900219909
+    second: pngtree-cherry-slice-png-image_21083006_10
+  - first:
+      213: -4811281963306290158
+    second: pngtree-cherry-slice-png-image_21083006_11
+  - first:
+      213: -4183745763389332183
+    second: pngtree-cherry-slice-png-image_21083006_12
+  - first:
+      213: -6126473164831079304
+    second: pngtree-cherry-slice-png-image_21083006_13
+  - first:
+      213: -940927460809255828
+    second: pngtree-cherry-slice-png-image_21083006_14
+  - first:
+      213: 3192396371970936426
+    second: pngtree-cherry-slice-png-image_21083006_15
+  - first:
+      213: 6431086820746261650
+    second: pngtree-cherry-slice-png-image_21083006_16
+  - first:
+      213: 5536563880680202185
+    second: pngtree-cherry-slice-png-image_21083006_17
+  - first:
+      213: 1573228908234743977
+    second: pngtree-cherry-slice-png-image_21083006_18
+  - first:
+      213: 5852260215778615167
+    second: pngtree-cherry-slice-png-image_21083006_19
+  - first:
+      213: -5616113545807736466
+    second: pngtree-cherry-slice-png-image_21083006_20
+  - first:
+      213: -5315694930434673045
+    second: pngtree-cherry-slice-png-image_21083006_21
+  - first:
+      213: -3978674838274661664
+    second: pngtree-cherry-slice-png-image_21083006_22
+  - first:
+      213: 342954583347448327
+    second: pngtree-cherry-slice-png-image_21083006_23
+  - first:
+      213: 6486165142729719100
+    second: pngtree-cherry-slice-png-image_21083006_24
+  - first:
+      213: 3788245116209476593
+    second: pngtree-cherry-slice-png-image_21083006_25
+  - first:
+      213: 1870608555313207868
+    second: pngtree-cherry-slice-png-image_21083006_26
+  - first:
+      213: -2085771367272583761
+    second: pngtree-cherry-slice-png-image_21083006_27
+  - first:
+      213: 1067095593568333576
+    second: pngtree-cherry-slice-png-image_21083006_28
+  - first:
+      213: -5698442273176689431
+    second: pngtree-cherry-slice-png-image_21083006_29
+  - first:
+      213: 3411327987903564395
+    second: pngtree-cherry-slice-png-image_21083006_30
+  - first:
+      213: 6794871265566775555
+    second: pngtree-cherry-slice-png-image_21083006_31
+  - first:
+      213: -5538258427072680748
+    second: pngtree-cherry-slice-png-image_21083006_32
+  - first:
+      213: 8952020033197264934
+    second: pngtree-cherry-slice-png-image_21083006_33
+  - first:
+      213: 8700386299010214433
+    second: pngtree-cherry-slice-png-image_21083006_34
+  - first:
+      213: 5966040523568043274
+    second: pngtree-cherry-slice-png-image_21083006_35
+  - first:
+      213: 2896608843216136099
+    second: pngtree-cherry-slice-png-image_21083006_36
+  - first:
+      213: -917580089544484052
+    second: pngtree-cherry-slice-png-image_21083006_37
+  - first:
+      213: 9085497043075213437
+    second: pngtree-cherry-slice-png-image_21083006_38
+  - first:
+      213: 739245763167174874
+    second: pngtree-cherry-slice-png-image_21083006_39
+  - first:
+      213: 3934992157140536864
+    second: pngtree-cherry-slice-png-image_21083006_40
+  - first:
+      213: 1526808402349316172
+    second: pngtree-cherry-slice-png-image_21083006_41
+  - first:
+      213: 8544361208929344485
+    second: pngtree-cherry-slice-png-image_21083006_42
+  - first:
+      213: -4042329180081816334
+    second: pngtree-cherry-slice-png-image_21083006_43
+  - first:
+      213: -7767475894052789403
+    second: pngtree-cherry-slice-png-image_21083006_44
+  - first:
+      213: -5421808950656839366
+    second: pngtree-cherry-slice-png-image_21083006_45
+  - first:
+      213: 4015709423389786136
+    second: pngtree-cherry-slice-png-image_21083006_46
+  - first:
+      213: 4084916009465870205
+    second: pngtree-cherry-slice-png-image_21083006_47
+  - first:
+      213: 577806698277009831
+    second: pngtree-cherry-slice-png-image_21083006_48
+  - first:
+      213: 6633491045006066469
+    second: pngtree-cherry-slice-png-image_21083006_49
+  - first:
+      213: -6951225337560531491
+    second: pngtree-cherry-slice-png-image_21083006_50
+  - first:
+      213: -1459433706920660907
+    second: pngtree-cherry-slice-png-image_21083006_51
+  - first:
+      213: -118288774858361625
+    second: pngtree-cherry-slice-png-image_21083006_52
+  - first:
+      213: 8168364734050652290
+    second: pngtree-cherry-slice-png-image_21083006_53
+  - first:
+      213: -4350921322005213403
+    second: pngtree-cherry-slice-png-image_21083006_54
+  - first:
+      213: 8781738023601902365
+    second: pngtree-cherry-slice-png-image_21083006_55
+  - first:
+      213: 5178332836198011337
+    second: pngtree-cherry-slice-png-image_21083006_56
+  - first:
+      213: 3361596897626757967
+    second: pngtree-cherry-slice-png-image_21083006_57
+  - first:
+      213: -9071136621001126907
+    second: pngtree-cherry-slice-png-image_21083006_58
+  - first:
+      213: 7713374714469042074
+    second: pngtree-cherry-slice-png-image_21083006_59
+  - first:
+      213: -6821296549024437692
+    second: pngtree-cherry-slice-png-image_21083006_60
+  - first:
+      213: 2308627927822185613
+    second: pngtree-cherry-slice-png-image_21083006_61
+  - first:
+      213: -7096567059890386846
+    second: pngtree-cherry-slice-png-image_21083006_62
+  - first:
+      213: 8915274335839640877
+    second: pngtree-cherry-slice-png-image_21083006_63
+  - first:
+      213: -1148868781859703098
+    second: pngtree-cherry-slice-png-image_21083006_64
+  - first:
+      213: -6526480309775672633
+    second: pngtree-cherry-slice-png-image_21083006_65
+  - first:
+      213: -9044784193919142140
+    second: pngtree-cherry-slice-png-image_21083006_66
+  - first:
+      213: 4291014921327687514
+    second: pngtree-cherry-slice-png-image_21083006_67
+  - first:
+      213: 8539940032778972198
+    second: pngtree-cherry-slice-png-image_21083006_68
+  - first:
+      213: 8834509991390418495
+    second: pngtree-cherry-slice-png-image_21083006_69
+  - first:
+      213: -6780302079985182020
+    second: pngtree-cherry-slice-png-image_21083006_70
+  - first:
+      213: -6510320915349642620
+    second: pngtree-cherry-slice-png-image_21083006_71
+  - first:
+      213: 7402218701969093781
+    second: pngtree-cherry-slice-png-image_21083006_72
+  - first:
+      213: 8888371737845679620
+    second: pngtree-cherry-slice-png-image_21083006_73
+  - first:
+      213: 8352173121357800244
+    second: pngtree-cherry-slice-png-image_21083006_74
+  - first:
+      213: -4843663384697322887
+    second: pngtree-cherry-slice-png-image_21083006_75
+  - first:
+      213: -7508712240691276632
+    second: pngtree-cherry-slice-png-image_21083006_76
+  - first:
+      213: -2489207283101172200
+    second: pngtree-cherry-slice-png-image_21083006_77
+  - first:
+      213: -6311285166772471472
+    second: pngtree-cherry-slice-png-image_21083006_78
+  - first:
+      213: 4543232338929455245
+    second: pngtree-cherry-slice-png-image_21083006_79
+  - first:
+      213: -7571628620052810622
+    second: pngtree-cherry-slice-png-image_21083006_80
+  - first:
+      213: -5141261261668164320
+    second: pngtree-cherry-slice-png-image_21083006_81
+  - first:
+      213: 135261599391724022
+    second: pngtree-cherry-slice-png-image_21083006_82
+  - first:
+      213: 2486235640732527823
+    second: pngtree-cherry-slice-png-image_21083006_83
+  - first:
+      213: -4462409162296803714
+    second: pngtree-cherry-slice-png-image_21083006_84
+  - first:
+      213: -99324014953778062
+    second: pngtree-cherry-slice-png-image_21083006_85
+  - first:
+      213: -3720836994607628262
+    second: pngtree-cherry-slice-png-image_21083006_86
+  - first:
+      213: 955191678800885728
+    second: pngtree-cherry-slice-png-image_21083006_87
+  - first:
+      213: 2756900361236231293
+    second: pngtree-cherry-slice-png-image_21083006_88
+  - first:
+      213: 6377009178307659462
+    second: pngtree-cherry-slice-png-image_21083006_89
+  - first:
+      213: 1390691118022299986
+    second: pngtree-cherry-slice-png-image_21083006_90
+  - first:
+      213: -6118131065552752114
+    second: pngtree-cherry-slice-png-image_21083006_91
+  - first:
+      213: 4841636462047838407
+    second: pngtree-cherry-slice-png-image_21083006_92
+  - first:
+      213: -2083563924690280161
+    second: pngtree-cherry-slice-png-image_21083006_93
+  - first:
+      213: 4416864616735305024
+    second: pngtree-cherry-slice-png-image_21083006_94
+  - first:
+      213: -212063987451949750
+    second: pngtree-cherry-slice-png-image_21083006_95
+  - first:
+      213: -2483933002834482053
+    second: pngtree-cherry-slice-png-image_21083006_96
+  - first:
+      213: 7726059422789279567
+    second: pngtree-cherry-slice-png-image_21083006_97
+  - first:
+      213: -7390525949917006325
+    second: pngtree-cherry-slice-png-image_21083006_98
+  - first:
+      213: 39897534442348545
+    second: pngtree-cherry-slice-png-image_21083006_99
+  - first:
+      213: -482715473047874006
+    second: pngtree-cherry-slice-png-image_21083006_100
+  - first:
+      213: -92333409442492595
+    second: pngtree-cherry-slice-png-image_21083006_101
+  - first:
+      213: -9214471994842475850
+    second: pngtree-cherry-slice-png-image_21083006_102
+  - first:
+      213: -7946069519712960622
+    second: pngtree-cherry-slice-png-image_21083006_103
+  - first:
+      213: 4694042761802303980
+    second: pngtree-cherry-slice-png-image_21083006_104
+  - first:
+      213: 1057904611877517832
+    second: pngtree-cherry-slice-png-image_21083006_105
+  - first:
+      213: -2504290365204620000
+    second: pngtree-cherry-slice-png-image_21083006_106
+  - first:
+      213: -315005858494324822
+    second: pngtree-cherry-slice-png-image_21083006_107
+  - first:
+      213: -3213918978934784386
+    second: pngtree-cherry-slice-png-image_21083006_108
+  - first:
+      213: 6457457313623261229
+    second: pngtree-cherry-slice-png-image_21083006_109
+  - first:
+      213: 3275060777165562335
+    second: pngtree-cherry-slice-png-image_21083006_110
+  - first:
+      213: -321239497123366411
+    second: pngtree-cherry-slice-png-image_21083006_111
+  - first:
+      213: -1532227954121249990
+    second: pngtree-cherry-slice-png-image_21083006_112
+  - first:
+      213: 6014343780493904036
+    second: pngtree-cherry-slice-png-image_21083006_113
+  - first:
+      213: 4476881439133779340
+    second: pngtree-cherry-slice-png-image_21083006_114
+  - first:
+      213: -6247635891971930944
+    second: pngtree-cherry-slice-png-image_21083006_115
+  - first:
+      213: -1728000571951697473
+    second: pngtree-cherry-slice-png-image_21083006_116
+  - first:
+      213: 2606331320269071440
+    second: pngtree-cherry-slice-png-image_21083006_117
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 2246
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87412a506734d0f0800000000000000
+      internalID: -1093187922575669364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_1
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 2365
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6700b7dc0671f0e0800000000000000
+      internalID: -2237877742296103061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_2
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 2390
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007ffaed112ad0270800000000000000
+      internalID: 8218403092655240960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_3
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 2246
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a017f2bdebb556d0800000000000000
+      internalID: -3002286946988388191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_4
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 2365
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ee584e4310c26e0800000000000000
+      internalID: -1861111219326947690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_5
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 2390
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2678da4418e5db0800000000000000
+      internalID: -4801258020761279757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_6
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 2246
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f6b7f0b15970210800000000000000
+      internalID: 1299170960976080683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_7
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 2365
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cec1b87f544147d0800000000000000
+      internalID: -2935990305231352119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_8
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 2390
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1faa294c19812ff50800000000000000
+      internalID: 6913615392314403569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_9
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 2246
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cead0781d9f0f9990800000000000000
+      internalID: -7377160497215251732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_10
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 2365
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9c2dddfa2d818c0800000000000000
+      internalID: -4028238213900219909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_11
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 2390
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21472eeab84ea3db0800000000000000
+      internalID: -4811281963306290158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_12
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 2397
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92522a6056950f5c0800000000000000
+      internalID: -4183745763389332183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_13
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 346
+        width: 1735
+        height: 2019
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874c744bd156afaa0800000000000000
+      internalID: -6126473164831079304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_14
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 2308
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64dd0ba57721f2f0800000000000000
+      internalID: -940927460809255828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_15
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 2346
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ec295169bad4c20800000000000000
+      internalID: 3192396371970936426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_16
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 2308
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294f64ed36fcf3950800000000000000
+      internalID: 6431086820746261650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_17
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 2346
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf9338f383d5dc40800000000000000
+      internalID: 5536563880680202185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_18
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 2308
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a025b15b5b35d510800000000000000
+      internalID: 1573228908234743977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_19
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 2346
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f92aed8a7673150800000000000000
+      internalID: 5852260215778615167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_20
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 2308
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61dedb4c7e8f02b0800000000000000
+      internalID: -5616113545807736466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_21
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 2346
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66b811ef9bda36b0800000000000000
+      internalID: -5315694930434673045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_22
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 2247
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2aad38058e8c8c0800000000000000
+      internalID: -3978674838274661664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_23
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 2278
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a4482606b62c400800000000000000
+      internalID: 342954583347448327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_24
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 2162
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3dfce605dc730a50800000000000000
+      internalID: 6486165142729719100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_25
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 2162
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f336c9bcdc829430800000000000000
+      internalID: 3788245116209476593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_26
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 1914
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a1045f19cb5f910800000000000000
+      internalID: 1870608555313207868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_27
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 2085
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad690b0ef9dd03e0800000000000000
+      internalID: -2085771367272583761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_28
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 2110
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f6604e9c51fce00800000000000000
+      internalID: 1067095593568333576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_29
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 2028
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4eb36b1f01be0b0800000000000000
+      internalID: -5698442273176689431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_30
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 2066
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a07532bb8775f20800000000000000
+      internalID: 3411327987903564395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_31
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1968
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309dd9e4a6b3c4e50800000000000000
+      internalID: 6794871265566775555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_32
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1999
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dce404bd472423b0800000000000000
+      internalID: -5538258427072680748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_33
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 1968
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62057e45ac6fb3c70800000000000000
+      internalID: 8952020033197264934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_34
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1645
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12aed290e3bfdb870800000000000000
+      internalID: 8700386299010214433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_35
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 1764
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05dbda2f32abc250800000000000000
+      internalID: 5966040523568043274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_36
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 1789
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a727216562d23820800000000000000
+      internalID: 2896608843216136099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_37
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 1796
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bdab525c91443f0800000000000000
+      internalID: -917580089544484052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_38
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 1707
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d782c547c6b261e70800000000000000
+      internalID: 9085497043075213437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_39
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 1745
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0ca4bda14524a00800000000000000
+      internalID: 739245763167174874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_40
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 1647
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e4f48b486eb9630800000000000000
+      internalID: 3934992157140536864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_41
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 1676
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48dc1e0720503510800000000000000
+      internalID: 1526808402349316172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_42
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1560
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb5cd2ef3ba39670800000000000000
+      internalID: 8544361208929344485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_43
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 1560
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcf6042703c6e7c0800000000000000
+      internalID: -4042329180081816334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_44
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 1313
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563e29504d1643490800000000000000
+      internalID: -7767475894052789403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_45
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1484
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31d0104c7dd1c4b0800000000000000
+      internalID: -5421808950656839366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_46
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1509
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8104656c17aaab730800000000000000
+      internalID: 4015709423389786136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_47
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1426
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77f481c77980b830800000000000000
+      internalID: 4084916009465870205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_48
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1465
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a974a77128c40800800000000000000
+      internalID: 577806698277009831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_49
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1366
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523425ea5f4ee0c50800000000000000
+      internalID: 6633491045006066469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_50
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1398
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd72097269488f90800000000000000
+      internalID: -6951225337560531491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_51
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 1368
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55033c5a6cc0fbbe0800000000000000
+      internalID: -1459433706920660907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_52
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1044
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4b6a96cf0cb5ef0800000000000000
+      internalID: -118288774858361625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_53
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 1163
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280dae0a27cdb5170800000000000000
+      internalID: 8168364734050652290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_54
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 1188
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fc43c1c1c6e93c0800000000000000
+      internalID: -4350921322005213403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_55
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 1195
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13155f64300fd970800000000000000
+      internalID: 8781738023601902365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_56
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 1106
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1d25e47422dd740800000000000000
+      internalID: 5178332836198011337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_57
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 1144
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b1911619ac6ae20800000000000000
+      internalID: 3361596897626757967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_58
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 1045
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cc03cdd49dc1280800000000000000
+      internalID: -9071136621001126907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_59
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 1076
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9748638f696b0b60800000000000000
+      internalID: 7713374714469042074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_60
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 960
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44aeccfede2e551a0800000000000000
+      internalID: -6821296549024437692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_61
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 960
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8433646ed4e90020800000000000000
+      internalID: 2308627927822185613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_62
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 712
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268ce76bbdde38d90800000000000000
+      internalID: -7096567059890386846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_63
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 883
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dd0e6f5ca69bb70800000000000000
+      internalID: 8915274335839640877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_64
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 908
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c677bb0ee56e00f0800000000000000
+      internalID: -1148868781859703098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_65
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 826
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca5d3eacb84d65a0800000000000000
+      internalID: -6526480309775672633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_66
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 864
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407b16b62b87a7280800000000000000
+      internalID: -9044784193919142140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_67
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 766
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5733af065fbc8b30800000000000000
+      internalID: 4291014921327687514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_68
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 797
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cade89636f38670800000000000000
+      internalID: 8539940032778972198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_69
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 766
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f361779a70c7a9a70800000000000000
+      internalID: 8834509991390418495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_70
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 443
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba14ac8e2787e1a0800000000000000
+      internalID: -6780302079985182020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_71
+      rect:
+        serializedVersion: 2
+        x: 2262
+        y: 562
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482e9c2ee91b6a5a0800000000000000
+      internalID: -6510320915349642620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_72
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 587
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594fe98d0b6f9b660800000000000000
+      internalID: 7402218701969093781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_73
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 594
+        width: 90
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406c9e1c007d95b70800000000000000
+      internalID: 8888371737845679620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_74
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 505
+        width: 53
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433e811c331e8e370800000000000000
+      internalID: 8352173121357800244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_75
+      rect:
+        serializedVersion: 2
+        x: 2249
+        y: 543
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972cc8f70d9d7ccb0800000000000000
+      internalID: -4843663384697322887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_76
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 445
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a418fcfff1bbc790800000000000000
+      internalID: -7508712240691276632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_77
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 474
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e70761a2f847dd0800000000000000
+      internalID: -2489207283101172200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_78
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 358
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059b556549fc968a0800000000000000
+      internalID: -6311285166772471472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_79
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 111
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8015fdbdbdcc0f30800000000000000
+      internalID: 4543232338929455245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_80
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 111
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2843292e2eb2ce690800000000000000
+      internalID: -7571628620052810622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_81
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 111
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ddac04f1296a8b0800000000000000
+      internalID: -5141261261668164320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_82
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 358
+        width: 75
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1be7f35bb80e100800000000000000
+      internalID: 135261599391724022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_83
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 111
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc27c18422e08220800000000000000
+      internalID: 2486235640732527823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_84
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 282
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7eb9de72865212c0800000000000000
+      internalID: -4462409162296803714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_85
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 307
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274b30ba5512f9ef0800000000000000
+      internalID: -99324014953778062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_86
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 282
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10c74d977eec5cc0800000000000000
+      internalID: -3720836994607628262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_87
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 307
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7f55365c5814d00800000000000000
+      internalID: 955191678800885728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_88
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 282
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74b1a8954a724620800000000000000
+      internalID: 2756900361236231293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_89
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 307
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c60f629f00bf7850800000000000000
+      internalID: 6377009178307659462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_90
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 282
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2519202243abc4310800000000000000
+      internalID: 1390691118022299986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_91
+      rect:
+        serializedVersion: 2
+        x: 2008
+        y: 307
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02327c0638081ba0800000000000000
+      internalID: -6118131065552752114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_92
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 224
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0c0fbc5b2f03340800000000000000
+      internalID: 4841636462047838407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_93
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 263
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11640256a1b513e0800000000000000
+      internalID: -2083563924690280161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_94
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 224
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04def75a7fadb4d30800000000000000
+      internalID: 4416864616735305024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_95
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 263
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d064e4de89e0df0800000000000000
+      internalID: -212063987451949750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_96
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 224
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c6e28281c478dd0800000000000000
+      internalID: -2483933002834482053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_97
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 263
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f1ae05c1a783b60800000000000000
+      internalID: 7726059422789279567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_98
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 224
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06f3e32ec39f6990800000000000000
+      internalID: -7390525949917006325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_99
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 263
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100a9df989ebd8000800000000000000
+      internalID: 39897534442348545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_100
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 164
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a269565b5dc0d49f0800000000000000
+      internalID: -482715473047874006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_101
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 196
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f8749d047f7bef0800000000000000
+      internalID: -92333409442492595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_102
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 164
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b211a28a8e9f1080800000000000000
+      internalID: -9214471994842475850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_103
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 196
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f33f43fd3e9b190800000000000000
+      internalID: -7946069519712960622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_104
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 164
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce948b19507942140800000000000000
+      internalID: 4694042761802303980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_105
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 196
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80af435b3ae6eae00800000000000000
+      internalID: 1057904611877517832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_106
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 164
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d9b8f5e29fe3dd0800000000000000
+      internalID: -2504290365204620000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_107
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 196
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf574637dfd0abf0800000000000000
+      internalID: -315005858494324822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_108
+      rect:
+        serializedVersion: 2
+        x: 2472
+        y: 166
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7eb4bb77bdd563d0800000000000000
+      internalID: -3213918978934784386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_109
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2043c2b63f7d9950800000000000000
+      internalID: 6457457313623261229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_110
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 0
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1a4c0cc6a537d20800000000000000
+      internalID: 3275060777165562335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_111
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 0
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9f22e116aba8bf0800000000000000
+      internalID: -321239497123366411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_112
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 0
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3beda73bce6cbae0800000000000000
+      internalID: -1532227954121249990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_113
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 0
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a84b619dcd377350800000000000000
+      internalID: 6014343780493904036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_114
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 0
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85cb1903f3112e30800000000000000
+      internalID: 4476881439133779340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_115
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 0
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c44805f140fb49a0800000000000000
+      internalID: -6247635891971930944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_116
+      rect:
+        serializedVersion: 2
+        x: 2287
+        y: 0
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1b52992a8e408e0800000000000000
+      internalID: -1728000571951697473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-cherry-slice-png-image_21083006_117
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 0
+        width: 90
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054ec9fd68c8b2420800000000000000
+      internalID: 2606331320269071440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngtree-cherry-slice-png-image_21083006_0: -1093187922575669364
+      pngtree-cherry-slice-png-image_21083006_1: -2237877742296103061
+      pngtree-cherry-slice-png-image_21083006_10: -4028238213900219909
+      pngtree-cherry-slice-png-image_21083006_100: -482715473047874006
+      pngtree-cherry-slice-png-image_21083006_101: -92333409442492595
+      pngtree-cherry-slice-png-image_21083006_102: -9214471994842475850
+      pngtree-cherry-slice-png-image_21083006_103: -7946069519712960622
+      pngtree-cherry-slice-png-image_21083006_104: 4694042761802303980
+      pngtree-cherry-slice-png-image_21083006_105: 1057904611877517832
+      pngtree-cherry-slice-png-image_21083006_106: -2504290365204620000
+      pngtree-cherry-slice-png-image_21083006_107: -315005858494324822
+      pngtree-cherry-slice-png-image_21083006_108: -3213918978934784386
+      pngtree-cherry-slice-png-image_21083006_109: 6457457313623261229
+      pngtree-cherry-slice-png-image_21083006_11: -4811281963306290158
+      pngtree-cherry-slice-png-image_21083006_110: 3275060777165562335
+      pngtree-cherry-slice-png-image_21083006_111: -321239497123366411
+      pngtree-cherry-slice-png-image_21083006_112: -1532227954121249990
+      pngtree-cherry-slice-png-image_21083006_113: 6014343780493904036
+      pngtree-cherry-slice-png-image_21083006_114: 4476881439133779340
+      pngtree-cherry-slice-png-image_21083006_115: -6247635891971930944
+      pngtree-cherry-slice-png-image_21083006_116: -1728000571951697473
+      pngtree-cherry-slice-png-image_21083006_117: 2606331320269071440
+      pngtree-cherry-slice-png-image_21083006_12: -4183745763389332183
+      pngtree-cherry-slice-png-image_21083006_13: -6126473164831079304
+      pngtree-cherry-slice-png-image_21083006_14: -940927460809255828
+      pngtree-cherry-slice-png-image_21083006_15: 3192396371970936426
+      pngtree-cherry-slice-png-image_21083006_16: 6431086820746261650
+      pngtree-cherry-slice-png-image_21083006_17: 5536563880680202185
+      pngtree-cherry-slice-png-image_21083006_18: 1573228908234743977
+      pngtree-cherry-slice-png-image_21083006_19: 5852260215778615167
+      pngtree-cherry-slice-png-image_21083006_2: 8218403092655240960
+      pngtree-cherry-slice-png-image_21083006_20: -5616113545807736466
+      pngtree-cherry-slice-png-image_21083006_21: -5315694930434673045
+      pngtree-cherry-slice-png-image_21083006_22: -3978674838274661664
+      pngtree-cherry-slice-png-image_21083006_23: 342954583347448327
+      pngtree-cherry-slice-png-image_21083006_24: 6486165142729719100
+      pngtree-cherry-slice-png-image_21083006_25: 3788245116209476593
+      pngtree-cherry-slice-png-image_21083006_26: 1870608555313207868
+      pngtree-cherry-slice-png-image_21083006_27: -2085771367272583761
+      pngtree-cherry-slice-png-image_21083006_28: 1067095593568333576
+      pngtree-cherry-slice-png-image_21083006_29: -5698442273176689431
+      pngtree-cherry-slice-png-image_21083006_3: -3002286946988388191
+      pngtree-cherry-slice-png-image_21083006_30: 3411327987903564395
+      pngtree-cherry-slice-png-image_21083006_31: 6794871265566775555
+      pngtree-cherry-slice-png-image_21083006_32: -5538258427072680748
+      pngtree-cherry-slice-png-image_21083006_33: 8952020033197264934
+      pngtree-cherry-slice-png-image_21083006_34: 8700386299010214433
+      pngtree-cherry-slice-png-image_21083006_35: 5966040523568043274
+      pngtree-cherry-slice-png-image_21083006_36: 2896608843216136099
+      pngtree-cherry-slice-png-image_21083006_37: -917580089544484052
+      pngtree-cherry-slice-png-image_21083006_38: 9085497043075213437
+      pngtree-cherry-slice-png-image_21083006_39: 739245763167174874
+      pngtree-cherry-slice-png-image_21083006_4: -1861111219326947690
+      pngtree-cherry-slice-png-image_21083006_40: 3934992157140536864
+      pngtree-cherry-slice-png-image_21083006_41: 1526808402349316172
+      pngtree-cherry-slice-png-image_21083006_42: 8544361208929344485
+      pngtree-cherry-slice-png-image_21083006_43: -4042329180081816334
+      pngtree-cherry-slice-png-image_21083006_44: -7767475894052789403
+      pngtree-cherry-slice-png-image_21083006_45: -5421808950656839366
+      pngtree-cherry-slice-png-image_21083006_46: 4015709423389786136
+      pngtree-cherry-slice-png-image_21083006_47: 4084916009465870205
+      pngtree-cherry-slice-png-image_21083006_48: 577806698277009831
+      pngtree-cherry-slice-png-image_21083006_49: 6633491045006066469
+      pngtree-cherry-slice-png-image_21083006_5: -4801258020761279757
+      pngtree-cherry-slice-png-image_21083006_50: -6951225337560531491
+      pngtree-cherry-slice-png-image_21083006_51: -1459433706920660907
+      pngtree-cherry-slice-png-image_21083006_52: -118288774858361625
+      pngtree-cherry-slice-png-image_21083006_53: 8168364734050652290
+      pngtree-cherry-slice-png-image_21083006_54: -4350921322005213403
+      pngtree-cherry-slice-png-image_21083006_55: 8781738023601902365
+      pngtree-cherry-slice-png-image_21083006_56: 5178332836198011337
+      pngtree-cherry-slice-png-image_21083006_57: 3361596897626757967
+      pngtree-cherry-slice-png-image_21083006_58: -9071136621001126907
+      pngtree-cherry-slice-png-image_21083006_59: 7713374714469042074
+      pngtree-cherry-slice-png-image_21083006_6: 1299170960976080683
+      pngtree-cherry-slice-png-image_21083006_60: -6821296549024437692
+      pngtree-cherry-slice-png-image_21083006_61: 2308627927822185613
+      pngtree-cherry-slice-png-image_21083006_62: -7096567059890386846
+      pngtree-cherry-slice-png-image_21083006_63: 8915274335839640877
+      pngtree-cherry-slice-png-image_21083006_64: -1148868781859703098
+      pngtree-cherry-slice-png-image_21083006_65: -6526480309775672633
+      pngtree-cherry-slice-png-image_21083006_66: -9044784193919142140
+      pngtree-cherry-slice-png-image_21083006_67: 4291014921327687514
+      pngtree-cherry-slice-png-image_21083006_68: 8539940032778972198
+      pngtree-cherry-slice-png-image_21083006_69: 8834509991390418495
+      pngtree-cherry-slice-png-image_21083006_7: -2935990305231352119
+      pngtree-cherry-slice-png-image_21083006_70: -6780302079985182020
+      pngtree-cherry-slice-png-image_21083006_71: -6510320915349642620
+      pngtree-cherry-slice-png-image_21083006_72: 7402218701969093781
+      pngtree-cherry-slice-png-image_21083006_73: 8888371737845679620
+      pngtree-cherry-slice-png-image_21083006_74: 8352173121357800244
+      pngtree-cherry-slice-png-image_21083006_75: -4843663384697322887
+      pngtree-cherry-slice-png-image_21083006_76: -7508712240691276632
+      pngtree-cherry-slice-png-image_21083006_77: -2489207283101172200
+      pngtree-cherry-slice-png-image_21083006_78: -6311285166772471472
+      pngtree-cherry-slice-png-image_21083006_79: 4543232338929455245
+      pngtree-cherry-slice-png-image_21083006_8: 6913615392314403569
+      pngtree-cherry-slice-png-image_21083006_80: -7571628620052810622
+      pngtree-cherry-slice-png-image_21083006_81: -5141261261668164320
+      pngtree-cherry-slice-png-image_21083006_82: 135261599391724022
+      pngtree-cherry-slice-png-image_21083006_83: 2486235640732527823
+      pngtree-cherry-slice-png-image_21083006_84: -4462409162296803714
+      pngtree-cherry-slice-png-image_21083006_85: -99324014953778062
+      pngtree-cherry-slice-png-image_21083006_86: -3720836994607628262
+      pngtree-cherry-slice-png-image_21083006_87: 955191678800885728
+      pngtree-cherry-slice-png-image_21083006_88: 2756900361236231293
+      pngtree-cherry-slice-png-image_21083006_89: 6377009178307659462
+      pngtree-cherry-slice-png-image_21083006_9: -7377160497215251732
+      pngtree-cherry-slice-png-image_21083006_90: 1390691118022299986
+      pngtree-cherry-slice-png-image_21083006_91: -6118131065552752114
+      pngtree-cherry-slice-png-image_21083006_92: 4841636462047838407
+      pngtree-cherry-slice-png-image_21083006_93: -2083563924690280161
+      pngtree-cherry-slice-png-image_21083006_94: 4416864616735305024
+      pngtree-cherry-slice-png-image_21083006_95: -212063987451949750
+      pngtree-cherry-slice-png-image_21083006_96: -2483933002834482053
+      pngtree-cherry-slice-png-image_21083006_97: 7726059422789279567
+      pngtree-cherry-slice-png-image_21083006_98: -7390525949917006325
+      pngtree-cherry-slice-png-image_21083006_99: 39897534442348545
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

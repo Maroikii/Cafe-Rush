@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: c46d34d8b209b0d449cb682a746f3f86
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5960176174034246204
+    second: pngtree-brown-tea-cup-png-image_13319850_0
+  - first:
+      213: -7841509124527502503
+    second: pngtree-brown-tea-cup-png-image_13319850_1
+  - first:
+      213: -6014978585485201536
+    second: pngtree-brown-tea-cup-png-image_13319850_2
+  - first:
+      213: 1522520519107686353
+    second: pngtree-brown-tea-cup-png-image_13319850_3
+  - first:
+      213: -6933509286664782634
+    second: pngtree-brown-tea-cup-png-image_13319850_4
+  - first:
+      213: -425994419683705645
+    second: pngtree-brown-tea-cup-png-image_13319850_5
+  - first:
+      213: -1253313948760995820
+    second: pngtree-brown-tea-cup-png-image_13319850_6
+  - first:
+      213: -9102548119404930367
+    second: pngtree-brown-tea-cup-png-image_13319850_7
+  - first:
+      213: 505115847122192844
+    second: pngtree-brown-tea-cup-png-image_13319850_8
+  - first:
+      213: -8529773094791187214
+    second: pngtree-brown-tea-cup-png-image_13319850_9
+  - first:
+      213: 5497444591799696851
+    second: pngtree-brown-tea-cup-png-image_13319850_10
+  - first:
+      213: -2259461100636029520
+    second: pngtree-brown-tea-cup-png-image_13319850_11
+  - first:
+      213: -8951905952371460797
+    second: pngtree-brown-tea-cup-png-image_13319850_12
+  - first:
+      213: -3677828019113850329
+    second: pngtree-brown-tea-cup-png-image_13319850_13
+  - first:
+      213: -6429525253199486890
+    second: pngtree-brown-tea-cup-png-image_13319850_14
+  - first:
+      213: 2654233258669069603
+    second: pngtree-brown-tea-cup-png-image_13319850_15
+  - first:
+      213: 4234386296430310777
+    second: pngtree-brown-tea-cup-png-image_13319850_16
+  - first:
+      213: 5874485620355552861
+    second: pngtree-brown-tea-cup-png-image_13319850_17
+  - first:
+      213: 1659721173266913625
+    second: pngtree-brown-tea-cup-png-image_13319850_18
+  - first:
+      213: -1732039757899383114
+    second: pngtree-brown-tea-cup-png-image_13319850_19
+  - first:
+      213: 5880548738396688816
+    second: pngtree-brown-tea-cup-png-image_13319850_20
+  - first:
+      213: 5305789051919675688
+    second: pngtree-brown-tea-cup-png-image_13319850_21
+  - first:
+      213: 5824162951058632491
+    second: pngtree-brown-tea-cup-png-image_13319850_22
+  - first:
+      213: -5045624870797051065
+    second: pngtree-brown-tea-cup-png-image_13319850_23
+  - first:
+      213: 3062465086261557371
+    second: pngtree-brown-tea-cup-png-image_13319850_24
+  - first:
+      213: 7745410691244536864
+    second: pngtree-brown-tea-cup-png-image_13319850_25
+  - first:
+      213: 4615712975565098727
+    second: pngtree-brown-tea-cup-png-image_13319850_26
+  - first:
+      213: 2407960786732185582
+    second: pngtree-brown-tea-cup-png-image_13319850_27
+  - first:
+      213: 1237608927837667858
+    second: pngtree-brown-tea-cup-png-image_13319850_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 946
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c521fb1953394da0800000000000000
+      internalID: -5960176174034246204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_1
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1065
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bcd815ffc5d2390800000000000000
+      internalID: -7841509124527502503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1090
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fa29068d0868ca0800000000000000
+      internalID: -6014978585485201536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_3
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 946
+        width: 248
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df28a07854112510800000000000000
+      internalID: 1522520519107686353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_4
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1065
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc39710a0a37cf90800000000000000
+      internalID: -6933509286664782634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_5
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1090
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc34721550961af0800000000000000
+      internalID: -425994419683705645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_6
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1008
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4180f0c9a955b9ee0800000000000000
+      internalID: -1253313948760995820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_7
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1045
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca18f776b04da180800000000000000
+      internalID: -9102548119404930367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_8
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1008
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9832ecf28820700800000000000000
+      internalID: 505115847122192844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_9
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 1045
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4794e109820a980800000000000000
+      internalID: -8529773094791187214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_10
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 947
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddfc92cab8da4c40800000000000000
+      internalID: 5497444591799696851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_11
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 978
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdb6c0a918c4a0e0800000000000000
+      internalID: -2259461100636029520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_12
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 947
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345b13e27f074c380800000000000000
+      internalID: -8951905952371460797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_13
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 978
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a8dbf07eab5fcc0800000000000000
+      internalID: -3677828019113850329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 235
+        width: 1182
+        height: 735
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65024a8e8dcb5c6a0800000000000000
+      internalID: -6429525253199486890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_15
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 210
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3255ff5061bb5d420800000000000000
+      internalID: 2654233258669069603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_16
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 13
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975b280e6ef83ca30800000000000000
+      internalID: 4234386296430310777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_17
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 210
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56de6f1c8d568150800000000000000
+      internalID: 5874485620355552861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_18
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 13
+        width: 255
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959d4ce0d93880710800000000000000
+      internalID: 1659721173266913625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_19
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 127
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bebd85540f86f7e0800000000000000
+      internalID: -1732039757899383114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_20
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 165
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1918ccbe7eb9150800000000000000
+      internalID: 5880548738396688816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_21
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 185
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82134dc0803f1a940800000000000000
+      internalID: 5305789051919675688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_22
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 127
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f27d3a85593d050800000000000000
+      internalID: 5824162951058632491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 165
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bf342b9e65af9b0800000000000000
+      internalID: -5045624870797051065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_24
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 185
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78f7a335cf008a20800000000000000
+      internalID: 3062465086261557371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_25
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 67
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024b42b9cf93d7b60800000000000000
+      internalID: 7745410691244536864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_26
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 98
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee08b50f7e4e0040800000000000000
+      internalID: 4615712975565098727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_27
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 67
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7fd3ed39bca6120800000000000000
+      internalID: 2407960786732185582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-brown-tea-cup-png-image_13319850_28
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 98
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212cd9243cedc2110800000000000000
+      internalID: 1237608927837667858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pngtree-brown-tea-cup-png-image_13319850_0: -5960176174034246204
+      pngtree-brown-tea-cup-png-image_13319850_1: -7841509124527502503
+      pngtree-brown-tea-cup-png-image_13319850_10: 5497444591799696851
+      pngtree-brown-tea-cup-png-image_13319850_11: -2259461100636029520
+      pngtree-brown-tea-cup-png-image_13319850_12: -8951905952371460797
+      pngtree-brown-tea-cup-png-image_13319850_13: -3677828019113850329
+      pngtree-brown-tea-cup-png-image_13319850_14: -6429525253199486890
+      pngtree-brown-tea-cup-png-image_13319850_15: 2654233258669069603
+      pngtree-brown-tea-cup-png-image_13319850_16: 4234386296430310777
+      pngtree-brown-tea-cup-png-image_13319850_17: 5874485620355552861
+      pngtree-brown-tea-cup-png-image_13319850_18: 1659721173266913625
+      pngtree-brown-tea-cup-png-image_13319850_19: -1732039757899383114
+      pngtree-brown-tea-cup-png-image_13319850_2: -6014978585485201536
+      pngtree-brown-tea-cup-png-image_13319850_20: 5880548738396688816
+      pngtree-brown-tea-cup-png-image_13319850_21: 5305789051919675688
+      pngtree-brown-tea-cup-png-image_13319850_22: 5824162951058632491
+      pngtree-brown-tea-cup-png-image_13319850_23: -5045624870797051065
+      pngtree-brown-tea-cup-png-image_13319850_24: 3062465086261557371
+      pngtree-brown-tea-cup-png-image_13319850_25: 7745410691244536864
+      pngtree-brown-tea-cup-png-image_13319850_26: 4615712975565098727
+      pngtree-brown-tea-cup-png-image_13319850_27: 2407960786732185582
+      pngtree-brown-tea-cup-png-image_13319850_28: 1237608927837667858
+      pngtree-brown-tea-cup-png-image_13319850_3: 1522520519107686353
+      pngtree-brown-tea-cup-png-image_13319850_4: -6933509286664782634
+      pngtree-brown-tea-cup-png-image_13319850_5: -425994419683705645
+      pngtree-brown-tea-cup-png-image_13319850_6: -1253313948760995820
+      pngtree-brown-tea-cup-png-image_13319850_7: -9102548119404930367
+      pngtree-brown-tea-cup-png-image_13319850_8: 505115847122192844
+      pngtree-brown-tea-cup-png-image_13319850_9: -8529773094791187214
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

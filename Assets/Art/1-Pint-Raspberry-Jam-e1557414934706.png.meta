@@ -1,0 +1,235 @@
+fileFormatVersion: 2
+guid: c9fea570d7e58d647afbac807f79ce14
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6674943567705831256
+    second: 1-Pint-Raspberry-Jam-e1557414934706_0
+  - first:
+      213: 3986444474908090661
+    second: 1-Pint-Raspberry-Jam-e1557414934706_1
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 1-Pint-Raspberry-Jam-e1557414934706_0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 29
+        width: 554
+        height: 652
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 277, y: -192}
+        - {x: 277, y: 322}
+        - {x: 233, y: 326}
+        - {x: -175, y: 326}
+        - {x: -211, y: 302}
+        - {x: -224, y: 277}
+        - {x: -224, y: -24}
+        - {x: -189.8, y: -119}
+        - {x: -234, y: -119}
+        - {x: -272, y: -124}
+        - {x: -277, y: -144}
+        - {x: -277, y: -213}
+        - {x: -243, y: -258}
+        - {x: -211, y: -258}
+        - {x: -212, y: -259}
+        - {x: -210, y: -262}
+        - {x: -207, y: -261}
+        - {x: -207, y: -258}
+        - {x: -174.66667, y: -258}
+        - {x: -174, y: -260}
+        - {x: -169, y: -260}
+        - {x: -167, y: -258}
+        - {x: -167.4125, y: -256.7625}
+        - {x: -147, y: -247}
+        - {x: -147, y: -237.88889}
+        - {x: -116, y: -324}
+        - {x: 77, y: -324}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a88d17c036dd53a0800000000000000
+      internalID: -6674943567705831256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1-Pint-Raspberry-Jam-e1557414934706_1
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 32
+        width: 500
+        height: 649
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 220, y: -181.5}
+        - {x: 250, y: -59.5}
+        - {x: 250, y: 313.5}
+        - {x: 221, y: 324.5}
+        - {x: -250, y: 324.5}
+        - {x: -250, y: -120.5}
+        - {x: -249.19707, y: -122.39963}
+        - {x: -250, y: -122.5}
+        - {x: -250, y: -243.5}
+        - {x: -241, y: -257.5}
+        - {x: -237.11111, y: -258.6111}
+        - {x: -239, y: -260.5}
+        - {x: -237, y: -263.5}
+        - {x: -234, y: -262.5}
+        - {x: -234, y: -259.5}
+        - {x: -208, y: -259.5}
+        - {x: -195.72147, y: -248.91505}
+        - {x: -168, y: -314.5}
+        - {x: -128, y: -324.5}
+        - {x: 4, y: -324.5}
+      - - {x: -194, y: -259.5}
+        - {x: -195, y: -256.5}
+        - {x: -200, y: -256.5}
+        - {x: -202, y: -258.5}
+        - {x: -201, y: -261.5}
+        - {x: -196, y: -261.5}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52127bbf022b25730800000000000000
+      internalID: 3986444474908090661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 70d3ba7910d9e4842b6f4a550d897a4e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      1-Pint-Raspberry-Jam-e1557414934706_0: -6674943567705831256
+      1-Pint-Raspberry-Jam-e1557414934706_1: 3986444474908090661
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
